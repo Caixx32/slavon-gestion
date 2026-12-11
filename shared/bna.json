@@ -1,14 +1,14 @@
 {
  "fuente": "https://www.bna.com.ar/Personas",
- "fecha": "2026-12-09",
- "fechaPagina": "2026-12-09",
+ "fecha": "2026-12-11",
+ "fechaPagina": "2026-12-10",
  "billete": {
-  "compra": 1600.0,
-  "venta": 1650.0
+  "compra": 1605.0,
+  "venta": 1655.0
  },
  "divisa": {
-  "compra": 1616.0,
-  "venta": 1625.0
+  "compra": 1619.0,
+  "venta": 1628.0
  },
  "historico": {
   "2026-11-05": {
@@ -230,7 +230,17 @@
     "compra": 1616.0,
     "venta": 1625.0
    }
+  },
+  "2026-12-11": {
+   "billete": {
+    "compra": 1605.0,
+    "venta": 1655.0
+   },
+   "divisa": {
+    "compra": 1619.0,
+    "venta": 1628.0
+   }
   }
  },
- "actualizado": "2026-12-09T22:49-03:00"
+ "actualizado": "2026-12-11T01:51-03:00"
 }
