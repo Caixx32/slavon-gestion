@@ -1,7 +1,7 @@
 {
  "fuente": "https://www.bna.com.ar/Personas",
- "fecha": "2026-12-16",
- "fechaPagina": "2026-12-16",
+ "fecha": "2026-12-17",
+ "fechaPagina": "2026-12-17",
  "billete": {
   "compra": 1595.0,
   "venta": 1645.0
@@ -270,7 +270,17 @@
     "compra": 1609.0,
     "venta": 1618.0
    }
+  },
+  "2026-12-17": {
+   "billete": {
+    "compra": 1595.0,
+    "venta": 1645.0
+   },
+   "divisa": {
+    "compra": 1609.0,
+    "venta": 1618.0
+   }
   }
  },
- "actualizado": "2026-12-16T17:28-03:00"
+ "actualizado": "2026-12-17T14:22-03:00"
 }
