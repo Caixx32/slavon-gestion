@@ -7,8 +7,8 @@
   "venta": 1645.0
  },
  "divisa": {
-  "compra": 1609.0,
-  "venta": 1618.0
+  "compra": 1610.0,
+  "venta": 1619.0
  },
  "historico": {
   "2026-11-05": {
@@ -277,10 +277,10 @@
     "venta": 1645.0
    },
    "divisa": {
-    "compra": 1609.0,
-    "venta": 1618.0
+    "compra": 1610.0,
+    "venta": 1619.0
    }
   }
  },
- "actualizado": "2026-12-17T14:22-03:00"
+ "actualizado": "2026-12-17T18:23-03:00"
 }
